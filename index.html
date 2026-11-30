@@ -1,0 +1,744 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<!-- This site is hosted on Netlify. Anyone can build and deploy a site
+     like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=b8bf1f45-94b5-4f3c-8bee-4579d87aeab7
+     Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gully Kit | Jerseys under ₹350, delivered across India</title>
+<meta name="description" content="Gully Kit: jerseys under ₹350, dispatched within 2 days across India. Pay by UPI. Half sleeve, full sleeve and more.">
+<meta name="theme-color" content="#f2c200">
+<link rel="canonical" href="https://gullykit.netlify.app/">
+<link rel="icon" href="favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gully Kit">
+<meta property="og:locale" content="en_IN">
+<meta property="og:title" content="Gully Kit | Jerseys under ₹350, delivered across India">
+<meta property="og:description" content="Jerseys under ₹350. Dispatch within 2 days. Pay by UPI.">
+<meta property="og:url" content="https://gullykit.netlify.app/">
+<meta property="og:image" content="https://gullykit.netlify.app/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gully Kit | Jerseys under ₹350">
+<meta name="twitter:description" content="Jerseys under ₹350. Dispatch within 2 days. Pay by UPI.">
+<meta name="twitter:image" content="https://gullykit.netlify.app/img/og.jpg">
+<script src="site-data.js"></script>
+<script>(function(){try{var d=window.GK_DATA,b=d.banners||{},ps=d.products||[],f=ps.filter(function(p){return !p.hidden}).find(function(p){return p.id===b.heroProduct})||ps.filter(function(p){return !p.hidden})[0],ph=b.heroImage||(f&&f.photos[0]);if(!ph)return;var l=document.createElement("link");l.rel="preload";l.as="image";l.href=ph.big||("img/"+ph.id+"-900."+ph.ext);l.setAttribute("fetchpriority","high");document.head.appendChild(l)}catch(e){}})()</script>
+<style>
+:root{--bg:#fff;--ink:#141414;--mute:#5f5f5f;--line:#e2e2e2;--accent:#f2c200;--card:#f3f3f1;--err:#b3261e;--wa:#0f766e;--star:#8a6500}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101010;--ink:#f3f3f3;--mute:#a8a8a8;--line:#2c2c2c;--card:#1b1b1b;--err:#ff8a80;--star:#f2c200}}
+:root[data-theme="dark"]{--bg:#101010;--ink:#f3f3f3;--mute:#a8a8a8;--line:#2c2c2c;--card:#1b1b1b;--err:#ff8a80;--star:#f2c200}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px;-webkit-text-size-adjust:100%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--ink);font-family:"Helvetica Neue",Arial,sans-serif;line-height:1.55;font-size:16px;overflow-x:hidden}
+img{max-width:100%;height:auto}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;left:8px;top:-60px;background:var(--ink);color:var(--bg);padding:12px 18px;border-radius:8px;z-index:50}
+.skip:focus{top:8px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 5px var(--ink)}
+main:focus{outline:none;box-shadow:none}
+.topbar{background:var(--accent);color:#141414;text-align:center;font-size:14px;font-weight:600;padding:8px 16px}
+.topbar a{text-decoration:underline;margin-left:8px;display:inline-flex;align-items:center;min-height:44px;padding:0 6px}
+header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 12px;padding:6px 16px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:20}
+.logo{display:inline-flex;align-items:center;min-height:44px}
+.wm{--m:url(data:image/png;base64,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);display:block;height:30px;aspect-ratio:560/155;background:var(--ink);-webkit-mask:var(--m) center/contain no-repeat;mask:var(--m) center/contain no-repeat}
+footer .wm{height:38px}
+.hr{display:flex;align-items:center;gap:6px;order:2}
+.cartlink{display:inline-flex;align-items:center;gap:6px;min-height:44px;padding:0 12px;font-weight:700;font-size:15px;border-radius:999px}
+.badge{background:var(--accent);color:#141414;border-radius:999px;font-size:12px;font-weight:800;min-width:22px;height:22px;display:inline-grid;place-items:center;padding:0 6px}
+.mb{min-width:44px;min-height:44px;border:1px solid var(--line);border-radius:10px;background:none;cursor:pointer;font-size:20px;line-height:1}
+nav#nav{order:3;width:100%;display:none;flex-direction:column;padding:4px 0 10px}
+header.open nav#nav{display:flex}
+nav#nav a{display:flex;align-items:center;min-height:44px;padding:0 8px;font-size:16px;border-radius:8px}
+nav#nav a[aria-current="page"]{font-weight:800;box-shadow:inset 0 -3px 0 var(--accent)}
+@media(min-width:720px){
+  header{padding:6px 24px}
+  .mb{display:none}
+  nav#nav{display:flex;flex-direction:row;order:1;width:auto;padding:0;margin-left:auto;gap:4px}
+  .hr{order:2}
+  .logo{order:0}
+}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;background:var(--ink);color:var(--bg);padding:12px 26px;border-radius:999px;font-size:15px;font-weight:700;border:2px solid var(--ink);cursor:pointer;text-align:center}
+.btn.alt{background:var(--accent);color:#141414;border-color:var(--accent)}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.wa{background:var(--wa);border-color:var(--wa);color:#fff}
+.btn[disabled]{opacity:.55;cursor:not-allowed}
+.wrap{max-width:1100px;margin:auto;padding:0 16px}
+section,.page{max-width:1100px;margin:auto;padding:36px 16px}
+@media(min-width:720px){section,.page{padding:44px 24px}.wrap{padding:0 24px}}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.12}
+h2{font-size:clamp(22px,4vw,28px);margin-bottom:18px}
+.hero{display:grid;gap:24px;align-items:center;max-width:1100px;margin:auto;padding:32px 16px 12px}
+@media(min-width:820px){.hero{grid-template-columns:1fr 1fr;gap:48px;padding:48px 24px 16px}}
+.hero h1{font-size:clamp(38px,9vw,72px);font-weight:800;letter-spacing:-.035em;line-height:.98}
+.hero p{margin-top:14px;color:var(--mute);max-width:440px;font-size:17px}
+.hero .btn{margin-top:22px}
+.micro{margin-top:16px;font-size:14px;color:var(--mute)}
+.feat{position:relative;display:block;border-radius:16px;overflow:hidden;background:var(--card)}
+.feat img{width:100%;aspect-ratio:3/4;object-fit:cover;display:block;max-height:560px}
+.feat .cap{position:absolute;left:12px;right:12px;bottom:12px;background:var(--bg);border-radius:12px;padding:10px 14px;display:flex;justify-content:space-between;gap:10px;align-items:center;font-size:14px;font-weight:700}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;border:1px solid var(--line);border-radius:999px;padding:0 18px;font-size:15px;font-weight:600}
+.chips a[aria-current="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chips a:hover{border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 12px}
+@media(min-width:760px){.grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:20px 16px}}
+.card{position:relative}
+.ph{position:relative;aspect-ratio:3/4;border-radius:12px;overflow:hidden;background:var(--card);background-image:linear-gradient(100deg,transparent 30%,rgba(128,128,128,.18) 50%,transparent 70%);background-size:200% 100%;animation:sh 1.3s infinite linear}
+@keyframes sh{from{background-position:200% 0}to{background-position:-200% 0}}
+.ph img{width:100%;height:100%;object-fit:cover;display:block;opacity:0;transition:opacity .25s}
+.ph img.ld{opacity:1}
+.ph.err::after{content:"Image unavailable";position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px;animation:none}
+.ph.err{animation:none}
+.tag{position:absolute;top:10px;left:10px;background:var(--accent);color:#141414;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;z-index:1}
+.card h2,.card h3{font-size:15px;font-weight:700;margin:10px 0 0;letter-spacing:0}
+.card h2 a,.card h3 a{display:block;min-height:44px}
+.card h2 a::after,.card h3 a::after{content:"";position:absolute;inset:0}
+.meta{font-size:14px;color:var(--mute)}
+.price{font-size:16px;font-weight:700;margin-top:2px}
+.price s{color:var(--mute);font-weight:400;margin-left:6px;font-size:14px}
+.qa{position:relative;z-index:2;display:grid;gap:8px;margin-top:10px}
+.qa select{min-height:44px;padding:0 10px;border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.qa .btn{min-height:44px;padding:8px 12px;font-size:14px}
+.skel .sk{aspect-ratio:3/4;border-radius:12px}
+.skel .sk,.skel .sl{background:var(--card);background-image:linear-gradient(100deg,transparent 30%,rgba(128,128,128,.18) 50%,transparent 70%);background-size:200% 100%;animation:sh 1.3s infinite linear}
+.skel .sl{height:14px;border-radius:6px;margin-top:10px;width:70%}
+.msg{padding:40px 16px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:12px}
+.msg .btn{margin-top:16px}
+.band{position:relative;border-radius:16px;overflow:hidden;min-height:320px;display:grid;place-items:center;text-align:center;color:#fff;isolation:isolate}
+.band img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.band::before{content:"";position:absolute;inset:0;background:rgba(0,0,0,.62);z-index:-1}
+.band div{padding:36px 20px;max-width:620px}
+.band h2{font-size:clamp(30px,6vw,52px);line-height:1;margin-bottom:12px}
+.band p{margin-bottom:20px}
+.vall{position:relative;display:block;border-radius:16px;overflow:hidden}
+.vall img{width:100%;display:block;max-height:440px;object-fit:cover}
+.vall .btn{position:absolute;left:16px;bottom:16px}
+.trust{display:grid;gap:12px;grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(min-width:820px){.trust{grid-template-columns:repeat(5,minmax(0,1fr))}}
+.trust>*{background:var(--card);border-radius:14px;padding:16px;font-size:14px;color:var(--mute);text-align:left;border:0}
+.trust strong{display:block;color:var(--ink);font-size:16px;margin-bottom:4px}
+.trust button{cursor:pointer;min-height:44px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:12px;min-height:56px}
+summary::after{content:"+";font-size:22px}
+details[open] summary::after{content:"–"}
+details p{padding-bottom:16px;color:var(--mute);max-width:640px}
+.show{display:flex;gap:12px;overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
+.show a{flex:none;scroll-snap-align:start}
+.show img{height:300px;width:auto;aspect-ratio:3/4;object-fit:cover;border-radius:12px;display:block}
+.contact{display:grid;gap:16px;background:var(--card);border-radius:16px;padding:24px}
+@media(min-width:720px){.contact{grid-template-columns:1.2fr 1fr;align-items:center;padding:32px}}
+.contact .row{display:flex;flex-wrap:wrap;gap:10px}
+.contact p{color:var(--mute)}
+footer{border-top:1px solid var(--line);margin-top:24px}
+.fgrid{max-width:1100px;margin:auto;padding:32px 16px;display:grid;gap:28px}
+@media(min-width:760px){.fgrid{grid-template-columns:2fr 1fr 1fr 1fr;padding:40px 24px}}
+footer h2{font-size:15px;margin-bottom:8px}
+footer ul{padding:0;list-style:none}
+footer li a,footer .fl{display:inline-flex;align-items:center;min-height:44px;color:var(--mute);font-size:15px}
+footer a:hover{color:var(--ink);text-decoration:underline}
+.copy{grid-column:1/-1;font-size:13px;color:var(--mute)}
+.ig{display:inline-flex;align-items:center;gap:8px;min-height:44px}
+.ig svg,.btn svg{width:20px;height:20px;flex:none}
+.fab{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:30}
+.fab svg{width:30px;height:30px}
+.fab.hide,.hide{display:none}
+/* product page */
+.crumb{font-size:14px;color:var(--mute);margin-bottom:16px}
+.crumb a{display:inline-flex;min-height:44px;align-items:center;text-decoration:underline}
+.pdp{display:grid;gap:24px}
+@media(min-width:820px){.pdp{grid-template-columns:1.05fr 1fr;gap:48px}}
+.gal-main{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:14px;background:var(--card);display:block}
+.thumbs{display:flex;gap:10px;margin-top:10px;overflow-x:auto}
+.thumbs[hidden]{display:none}
+.thumbs button{border:2px solid transparent;border-radius:8px;padding:0;background:none;cursor:pointer;flex:none;min-width:44px;min-height:44px}
+.thumbs button[aria-current="true"]{border-color:var(--ink)}
+.thumbs img{width:72px;height:96px;object-fit:cover;border-radius:6px;display:block}
+.pdp h1{font-size:clamp(26px,5vw,36px)}
+.pdp .price{font-size:24px;margin:10px 0 2px}
+.save{display:inline-block;background:var(--accent);color:#141414;font-size:13px;font-weight:800;padding:2px 10px;border-radius:999px;margin-left:8px;vertical-align:middle}
+.note{font-size:14px;color:var(--mute)}
+.lbl{font-weight:700;font-size:15px;margin:20px 0 8px;display:flex;justify-content:space-between;align-items:center}
+.linkbtn{background:none;border:0;text-decoration:underline;cursor:pointer;color:var(--ink);min-height:44px;padding:0 4px;font-size:14px}
+.sizes{display:flex;gap:8px;flex-wrap:wrap}
+.sizes button{min-width:56px;min-height:48px;padding:0 14px;border:1px solid var(--ink);border-radius:10px;background:none;cursor:pointer;font-weight:700}
+.sizes button[aria-pressed="true"]{background:var(--ink);color:var(--bg)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:10px}
+.qty button{width:44px;height:44px;background:none;border:0;cursor:pointer;font-size:20px}
+.qty span{min-width:34px;text-align:center;font-weight:700}
+.actions{display:grid;gap:10px;margin-top:22px}
+.err{color:var(--err);font-size:14px;margin-top:8px;min-height:20px}
+.spec{margin-top:24px;border-top:1px solid var(--line)}
+.spec div{display:flex;justify-content:space-between;gap:20px;padding:12px 0;border-bottom:1px solid var(--line);font-size:15px}
+.spec span:first-child{color:var(--mute)}
+.desc{margin-top:20px;color:var(--mute)}
+.related{margin-top:48px}
+/* cart + checkout */
+.cart-row{display:grid;grid-template-columns:72px 1fr auto;gap:12px;padding:16px 0;border-bottom:1px solid var(--line);align-items:start}
+.cart-row img{width:72px;height:96px;object-fit:cover;border-radius:8px;display:block}
+.cart-row h3{font-size:15px}
+.cart-row .qty{margin-top:8px}
+.rm{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;min-height:44px;padding:0 6px;font-size:14px}
+.sum{margin-top:20px;display:grid;gap:8px;max-width:420px;margin-left:auto}
+.sum div{display:flex;justify-content:space-between;font-size:16px}
+.sum .tot{font-weight:800;font-size:19px;border-top:1px solid var(--line);padding-top:10px}
+.co{display:grid;gap:28px}
+@media(min-width:820px){.co{grid-template-columns:1.2fr 1fr;gap:48px}}
+form{display:grid;gap:14px}
+.two{display:grid;gap:14px}
+@media(min-width:520px){.two{grid-template-columns:1fr 1fr}}
+label{font-size:14px;font-weight:700;display:grid;gap:6px}
+input,select,textarea{padding:12px 14px;min-height:48px;border:1px solid var(--mute);border-radius:10px;background:var(--bg);width:100%}
+input.bad,textarea.bad{border-color:var(--err);border-width:2px}
+.box{border:1px solid var(--line);border-radius:14px;padding:20px;background:var(--card)}
+.pay{text-align:center;display:grid;gap:14px;justify-items:center}
+.qr{background:#fff;padding:12px;border-radius:10px;display:inline-block}
+.qr img,.qr canvas{display:block;max-width:220px;height:auto}
+.empty{text-align:center;padding:56px 16px;color:var(--mute)}
+.empty h1{color:var(--ink);margin-bottom:12px;font-size:28px}
+.empty .btn{margin:6px}
+/* policy + dialog */
+.doc{max-width:760px}
+.doc h1{font-size:clamp(28px,6vw,40px);margin-bottom:6px}
+.doc h2{font-size:20px;margin:28px 0 8px}
+.doc p,.doc li{color:var(--mute);margin-bottom:10px}
+.doc ul{padding-left:20px}
+.doc a{text-decoration:underline;color:var(--ink)}
+.ph-hold{background:var(--accent);color:#141414;padding:0 4px;border-radius:4px}
+dialog{border:0;border-radius:16px;padding:24px;max-width:min(520px,calc(100vw - 24px));width:100%;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(0,0,0,.6)}
+dialog h2{margin-bottom:8px}
+table{width:100%;border-collapse:collapse;margin:12px 0;font-size:15px}
+th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}
+.tw{overflow-x:auto}
+.tag.so{background:var(--ink);color:var(--bg)}
+.tag.off{left:auto;right:10px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.prev{background:#141414;color:#fff;padding:6px 16px;font-size:14px;display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap;text-align:center}
+.prev a,.prev button{color:#fff;text-decoration:underline;background:none;border:0;cursor:pointer;min-height:44px;padding:0 6px;font-size:14px}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.btn.sm{min-height:44px;padding:8px 16px;font-size:14px}
+.check{display:flex;gap:12px;align-items:flex-start;font-weight:400;font-size:15px;min-height:44px}
+.check input{width:24px;height:24px;min-height:0;flex:none;margin-top:2px;accent-color:var(--ink)}
+.disc{margin-top:20px;border:1px solid var(--line);border-radius:14px;padding:16px;background:var(--card);font-size:14px}
+.disc .dt{font-weight:800;font-size:13px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:6px}
+.disc p{color:var(--mute);margin:0 0 8px}
+.disc details{border:0;margin:8px 0 12px}
+.disc summary{min-height:44px;font-size:14px;text-decoration:underline}
+.disc summary::after{content:""}
+.disc details p{padding:0 0 8px;color:var(--mute);max-width:none}
+.disc ul{margin:0 0 8px;padding-left:20px;color:var(--mute)}
+.welcome{background:var(--card);border-radius:16px;padding:22px;margin:18px 0}
+.welcome p{color:var(--ink);font-size:17px;margin:0 0 12px}
+.welcome p:last-child{margin:0}
+.rgrid{display:grid;gap:12px;grid-template-columns:repeat(auto-fill,minmax(250px,1fr))}
+.rev{background:var(--card);border-radius:14px;padding:18px}
+.rev p{margin:0 0 8px}
+.stars{color:var(--star);font-size:18px;letter-spacing:2px}
+</style>
+<noscript><style>.skel{display:none}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar" role="region" aria-label="Store announcement">All jerseys under ₹350. Dispatch within 2 days across India.<a href="#collections">Shop now</a></div>
+<header id="top">
+  <a class="logo" href="#home" aria-label="Gully Kit, home"><span class="wm" role="img" aria-label="Gully Kit"></span></a>
+  <div class="hr">
+    <a class="cartlink" href="#cart" id="cl" aria-label="Cart, 0 items">Cart <span class="badge" id="cc" aria-hidden="true">0</span></a>
+    <button class="mb" id="mb" aria-expanded="false" aria-controls="nav" aria-label="Open menu">&#9776;</button>
+  </div>
+  <nav id="nav" aria-label="Main">
+    <a href="#home" data-n="home">Home</a>
+    <a href="#collections" data-n="collections">Collections</a>
+    <a href="#join" data-n="join" id="joinlink">Join</a>
+    <a href="#contact" data-n="contact">Contact</a>
+  </nav>
+</header>
+<main id="main" tabindex="-1">
+  <div id="app">
+    <div class="page skel" aria-hidden="true"><div class="grid">
+      <div><div class="sk"></div><div class="sl"></div><div class="sl" style="width:40%"></div></div>
+      <div><div class="sk"></div><div class="sl"></div><div class="sl" style="width:40%"></div></div>
+      <div><div class="sk"></div><div class="sl"></div><div class="sl" style="width:40%"></div></div>
+      <div><div class="sk"></div><div class="sl"></div><div class="sl" style="width:40%"></div></div>
+    </div></div>
+  </div>
+  <noscript>
+    <div class="page empty"><h1>Gully Kit</h1><p>Our store needs JavaScript to show jerseys and take orders.<br>Please turn it on, or order on WhatsApp or Instagram.</p>
+    <a class="btn wa" href="https://wa.me/916282743976">Chat on WhatsApp</a> <a class="btn line" href="https://www.instagram.com/gully.kit/" rel="noopener noreferrer">Instagram @gully.kit</a></div>
+  </noscript>
+</main>
+<div id="live" class="sr" role="status" aria-live="polite"></div>
+
+<footer>
+  <div class="fgrid">
+    <div>
+      <a class="logo" href="#home" aria-label="Gully Kit, home"><span class="wm" role="img" aria-label="Gully Kit"></span></a>
+      <p class="note" style="margin-top:8px;max-width:320px">Play anywhere. Wear everywhere.</p>
+      <p style="margin-top:8px"><a class="ig" href="https://www.instagram.com/gully.kit/" target="_blank" rel="noopener noreferrer" aria-label="Gully Kit on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>@gully.kit</a></p>
+      <p id="femail" style="margin-top:4px"></p>
+    </div>
+    <div><h2>Policies</h2><ul>
+      <li><a href="#terms">Terms of Service</a></li><li><a href="#privacy">Privacy Policy</a></li>
+      <li><a href="#refund">Return, Refund &amp; Exchange</a></li><li><a href="#shipping">Shipping Policy</a></li></ul></div>
+    <div><h2>Shop</h2><ul>
+      <li><a href="#half-sleeve">Half Sleeve</a></li><li><a href="#full-sleeve">Full Sleeve</a></li><li><a href="#sleeveless">Sleeveless</a></li></ul></div>
+    <div><h2>Help</h2><ul>
+      <li><a href="#contact">Contact us</a></li><li><a href="#join">Join the community</a></li><li><a href="#reviews">Customer reviews</a></li><li><button class="linkbtn fl" data-sc>Size chart</button></li><li id="fgrp"></li></ul></div>
+    <p class="copy">© 2026 Gully Kit. All rights reserved.</p>
+  </div>
+</footer>
+
+<aside aria-label="WhatsApp chat"><a class="fab" id="fab" href="#" target="_blank" rel="noopener noreferrer" aria-label="Chat with Gully Kit on WhatsApp (opens in a new tab)"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg></a></aside>
+
+<dialog id="sc" aria-labelledby="sc-t">
+  <h2 id="sc-t">Size chart</h2>
+  <p class="note">Chest and length in inches. Measure a jersey you like and compare. Between sizes? Go one size up.</p>
+  <div class="tw"><table><caption class="sr">Jersey size chart</caption><thead><tr><th scope="col">Size</th><th scope="col">Chest</th><th scope="col">Length</th></tr></thead><tbody id="sct"></tbody></table></div>
+  <p class="note"><span class="ph-hold">[CONFIRM]</span> These are sample measurements. Replace them with your supplier’s chart.</p>
+  <form method="dialog" style="margin-top:12px"><button class="btn" autofocus>Close</button></form>
+</dialog>
+
+<dialog id="rv" aria-labelledby="rv-t">
+  <h2 id="rv-t">Write a review</h2>
+  <p class="note">Tell us about your jersey. Your review opens in WhatsApp so you can send it to us.</p>
+  <form id="rvf" novalidate>
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>Order ID (optional)<input name="oid" placeholder="GK1234567" autocomplete="off"></label>
+    <label>Rating<select name="rate"><option value="5">5 stars, loved it</option><option value="4">4 stars</option><option value="3">3 stars</option><option value="2">2 stars</option><option value="1">1 star</option></select></label>
+    <label>Your review<textarea name="text" rows="4" required></textarea></label>
+    <label class="check"><input type="checkbox" name="ok" checked><span>You may show my review and first name on the Gully Kit site</span></label>
+    <div class="err" id="rve" role="alert"></div>
+    <div class="row"><button class="btn wa" type="submit">Send on WhatsApp</button><button class="btn line" type="button" data-close>Cancel</button></div>
+  </form>
+</dialog>
+
+<script>
+/* Policy-page details live here. Products, banners, payment and reviews are managed in the admin panel (open this site's address followed by /#manage). */
+const BASE={SITE_URL:"https://gullykit.netlify.app",LEGAL_NAME:"GULLY KIT",ADDRESS:"Tirur, Malappuram, Kerala, India",JURISDICTION:"Tirur, Malappuram, Kerala",GRIEVANCE:"[GRIEVANCE OFFICER NAME]"};
+const SIZE_CHART=[["S","38","26"],["M","40","27"],["L","42","28"],["XL","44","29"],["XXL","46","30"]];
+const FILTERS={collections:["All jerseys",""],"half-sleeve":["Half Sleeve","Half Sleeve"],"full-sleeve":["Full Sleeve","Full Sleeve"],sleeveless:["Sleeveless","Sleeveless"]};
+const isAdmin=(()=>{try{return Date.now()-Number(localStorage.getItem("gk_admin")||0)<432e5}catch(e){return false}})();
+const DATA=(()=>{const live=window.GK_DATA;if(!live)return null;if(isAdmin){try{const d=JSON.parse(localStorage.getItem("gk_draft")||"null");if(d&&d.data&&(d.baseRev||0)>=(live.rev||0))return d.data}catch(e){}}return live})();
+const DATA_OK=!!DATA, D=DATA||{rev:0,settings:{},banners:{},products:[],reviews:[]}, S=D.settings||{};
+const CONFIG=Object.assign({UPI_ID:"",PAYEE_NAME:"Gully Kit",WHATSAPP_NUMBER:"",INSTAGRAM_URL:"https://www.instagram.com/gully.kit/",INSTAGRAM_DM_URL:"https://ig.me/m/gully.kit",EMAIL:"",RESPONSE_TIME:"usually within 5 minutes",SHIPPING:0},BASE,S,{QR_IMAGE:S.qrImage||""});
+const BN=Object.assign({topbar:"All jerseys under ₹350. Dispatch within 2 days across India.",topbarCta:"Shop now",heroTitle:"Match-day jerseys under ₹350",heroSub:"Pick your jersey, pay with UPI, and we dispatch within 2 days across India.",heroCta:"Shop now",heroMicro:"Dispatch in 2 days · Delivery across India · Pay by UPI",heroProduct:null,heroImage:null,bandTitle:"Everyone’s kit. Under ₹350.",bandSub:"Pick your size, pay with UPI, and we’ll dispatch within 2 days.",bandCta:"Shop all jerseys",bandImage:null,viewAllImage:null,viewAllLabel:"View all jerseys"},D.banners||{});
+const REVIEWS=D.reviews||[];
+const PRODUCTS=(D.products||[]).filter(p=>!p.hidden).map(p=>Object.assign({tag:"New",showDiscount:true,soldOut:false,sizes:["S","M","L","XL","XXL"],specs:[],desc:"",alt:p.name},p));
+const offPct=p=>p.showDiscount&&p.mrp>p.price?Math.round((1-p.price/p.mrp)*100):0;
+
+const $=(s,r=document)=>r.querySelector(s), $$=(s,r=document)=>[...r.querySelectorAll(s)];
+const app=$("#app");
+const rs=n=>"₹"+n.toLocaleString("en-IN");
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const byId=id=>PRODUCTS.find(p=>p.id===id);
+const pimg=(ph,w)=>!ph?"":(w>=900?(ph.big||`img/${ph.id}-900.${ph.ext}`):(ph.small||`img/${ph.id}-480.${ph.ext}`));
+const small=ph=>pimg(ph,480), big=ph=>pimg(ph,900);
+const waAsk=p=>`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi Gully Kit, will "+p.name+" be back in stock?")}`;
+const validEmail=/^\S+@\S+\.\S+$/.test(CONFIG.EMAIL);
+const waChat=`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi Gully Kit, I have a question.")}`;
+const live=m=>{$("#live").textContent="";setTimeout(()=>$("#live").textContent=m,50)};
+const IC_WA='<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.2 14.2c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.2-.7-2.7-1.1-4.4-3.8-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.2-.2.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.4.6c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.4.1.6-.1l.8-1c.2-.2.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.2.1.8-.1 1.4Z"/></svg>';
+const IC_IG='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>';
+
+/* ---------- cart ---------- */
+let mem=[];
+const loadCart=()=>{try{return JSON.parse(localStorage.getItem("gk_cart")||"[]").filter(x=>byId(x.id)&&!byId(x.id).soldOut)}catch(e){return mem}};
+function saveCart(c){mem=c;try{localStorage.setItem("gk_cart",JSON.stringify(c))}catch(e){}updCount()}
+function updCount(){const n=loadCart().reduce((a,b)=>a+b.qty,0);$("#cc").textContent=n;$("#cl").setAttribute("aria-label",`Cart, ${n} item${n===1?"":"s"}`)}
+function addToCart(id,size,qty){const c=loadCart(),k=c.find(x=>x.id===id&&x.size===size);k?k.qty=Math.min(10,k.qty+qty):c.push({id,size,qty});saveCart(c)}
+function totals(){const c=loadCart(),sub=c.reduce((a,x)=>a+byId(x.id).price*x.qty,0),ship=c.length?CONFIG.SHIPPING:0;return{sub,ship,total:sub+ship}}
+
+/* ---------- components ---------- */
+function card(p,eager,lv=3){
+  return `<article class="card">${p.soldOut?'<span class="tag so">Sold out</span>':(p.tag?`<span class="tag">${esc(p.tag)}</span>`:"")}${!p.soldOut&&offPct(p)?`<span class="tag off">${offPct(p)}% off</span>`:""}
+  <div class="ph"><img src="${small(p.photos[0])}" srcset="${small(p.photos[0])} 480w, ${big(p.photos[0])} 900w" sizes="(min-width:760px) 25vw, 50vw" width="480" height="640" alt="${esc(p.alt)}" loading="${eager?"eager":"lazy"}" decoding="async" onload="this.classList.add('ld')" onerror="this.parentNode.classList.add('err')"></div>
+  <h${lv}><a href="#product-${p.id}">${esc(p.name)}</a></h${lv}>
+  <p class="meta">${esc(p.sleeve)}</p>
+  <div class="price">${rs(p.price)}${p.mrp>p.price?`<s><span class="sr">Original price </span>${rs(p.mrp)}</s>`:""}</div>
+  <div class="qa">${p.soldOut?`<button class="btn" disabled>Sold out</button>`:`<label class="sr" for="qs-${p.id}">Size for ${esc(p.name)}</label>
+  <select id="qs-${p.id}"><option value="">Select size</option>${p.sizes.map(s=>`<option>${s}</option>`).join("")}</select>
+  <button class="btn alt" data-add="${p.id}">Add to cart</button>`}</div></article>`;
+}
+function grid(list,eagerN=0,lv=3){
+  if(!list.length)return `<div class="msg"><p>No jerseys to show right now. Message us on Instagram for the latest drops.</p></div>`;
+  return `<div class="grid">${list.map((p,i)=>card(p,i<eagerN,lv)).join("")}</div>`;
+}
+function chips(active){
+  return `<nav class="chips" aria-label="Filter jerseys">${Object.entries(FILTERS).map(([k,v])=>`<a href="#${k}" ${k===active?'aria-current="true"':""}>${v[0]}</a>`).join("")}</nav>`;
+}
+function fixImgs(){$$(".ph img").forEach(i=>{if(i.complete&&i.naturalWidth)i.classList.add("ld")})}
+function setTitle(t){document.title=t?`${t} | Gully Kit`:"Gully Kit | Jerseys under ₹350, delivered across India"}
+
+/* ---------- views ---------- */
+function home(){
+  setTitle("");
+  const f=byId(BN.heroProduct)||PRODUCTS[0];
+  if(!f){app.innerHTML=`<div class="page"><div class="msg"><h1 style="font-size:26px;color:var(--ink)">Gully Kit</h1><p>Our jerseys are being updated. Message us on Instagram or WhatsApp.</p><a class="btn wa" href="${waChat}" target="_blank" rel="noopener noreferrer">${IC_WA}Chat on WhatsApp</a></div></div>`;return}
+  const hi=BN.heroImage||f.photos[0], bi=BN.bandImage||f.photos[0], vi=BN.viewAllImage||(PRODUCTS[Math.min(4,PRODUCTS.length-1)]||f).photos[0];
+  app.innerHTML=`
+  <div class="hero">
+    <div>
+      <h1>${esc(BN.heroTitle)}</h1>
+      <p>${esc(BN.heroSub)}</p>
+      <a class="btn alt" href="#new">${esc(BN.heroCta)}</a>
+      <p class="micro">${esc(BN.heroMicro)}</p>
+    </div>
+    <a class="feat" href="#product-${f.id}">
+      <img src="${big(hi)}" srcset="${small(hi)} 480w, ${big(hi)} 900w" sizes="(min-width:820px) 50vw, 100vw" width="900" height="1200" alt="${esc(f.alt)}" fetchpriority="high" decoding="async">
+      <span class="cap"><span>${esc(f.name)}</span><span>${rs(f.price)}</span></span>
+    </a>
+  </div>
+  <section id="new" aria-labelledby="h-new"><h2 id="h-new">New arrivals</h2>${chips("")}${grid(PRODUCTS)}</section>
+  <section aria-label="Offer"><div class="band"><img src="${big(bi)}" width="900" height="1200" alt="" loading="lazy"><div><h2>${esc(BN.bandTitle)}</h2><p>${esc(BN.bandSub)}</p><a class="btn alt" href="#collections">${esc(BN.bandCta)}</a></div></div></section>
+  <section id="trust" aria-labelledby="h-trust"><h2 id="h-trust">Why shop with Gully Kit</h2>
+    <div class="trust">
+      <div><strong>2-day dispatch</strong>Orders leave within 2 days of payment.</div>
+      <div><strong>Delivery across India</strong>Shipped to your door, 4 to 7 days.</div>
+      <div><strong>Pay by UPI</strong>GPay, PhonePe, Paytm or any UPI app.</div>
+      <div><strong>Fair returns policy</strong>No returns for size or change of mind. Damaged or wrong item? We’ll make it right. <a href="#refund" style="text-decoration:underline;display:flex;align-items:center;min-height:44px">Read policy</a></div>
+      <button type="button" data-sc><strong>Size chart</strong>Not sure of your size? Open the chart.</button>
+    </div></section>
+  <section aria-label="All jerseys"><a class="vall" href="#collections"><img src="${big(vi)}" width="900" height="1200" alt="Gully Kit jerseys" loading="lazy"><span class="btn alt">${esc(BN.viewAllLabel)}</span></a></section>
+  <section aria-labelledby="h-faq"><h2 id="h-faq">Frequently asked questions</h2>
+    <details><summary>How will I know my order is confirmed?</summary><p>We message you on WhatsApp once your payment is verified.</p></details>
+    <details><summary>How long will delivery take?</summary><p>Orders dispatch within 2 days. Delivery takes 4 to 7 days across India.</p></details>
+    <details><summary>How do I choose the right size?</summary><p>Pick S to XXL on the product page and check the size chart. Between sizes? Go one size up.</p></details>
+    <details><summary>Can I return or exchange a jersey?</summary><p>We don’t accept returns or exchanges for change of mind or wrong size, so please check the size chart first. If your jersey is damaged, defective or incorrect, WhatsApp us with your order ID and photos and we’ll review it.</p></details>
+  </section>
+  <section aria-labelledby="h-look"><h2 id="h-look">Lookbook</h2><div class="show">${PRODUCTS.map(p=>`<a href="#product-${p.id}"><img src="${small(p.photos[0])}" width="480" height="640" alt="${esc(p.name)}" loading="lazy"></a>`).join("")}</div></section>
+  <section id="reviews" aria-labelledby="h-rev"><h2 id="h-rev">Customer reviews</h2>
+    ${REVIEWS.length?`<div class="rgrid">${REVIEWS.map(r=>`<article class="rev"><p class="stars" role="img" aria-label="${r.rating} out of 5 stars">${"★".repeat(r.rating)}${"☆".repeat(5-r.rating)}</p><p>${esc(r.text)}</p><p class="note">${esc(r.name)}${r.verified?" · Verified buyer":""}${r.date?" · "+esc(r.date):""}</p></article>`).join("")}</div>`:`<div class="msg"><p>No reviews yet. Got your jersey? Be the first to tell us what you think.</p></div>`}
+    <p style="margin-top:16px"><button class="btn alt" type="button" data-rv>Write a review</button></p></section>
+  <section aria-labelledby="h-join"><div class="contact"><div><h2 id="h-join" style="margin-bottom:8px">Join the Gully Kit community</h2><p>New drops, offers and updates on WhatsApp. No password needed.</p></div><div class="row"><a class="btn alt" href="#join">Join now</a></div></div></section>
+  <section id="contact" aria-labelledby="h-contact"><div class="contact">
+    <div><h2 id="h-contact" style="margin-bottom:8px">Talk to us</h2><p>We reply ${esc(CONFIG.RESPONSE_TIME)}.</p>
+    <p>${validEmail?`Email: <a href="mailto:${CONFIG.EMAIL}" style="text-decoration:underline;display:inline-flex;align-items:center;min-height:44px">${CONFIG.EMAIL}</a>`:`Email: <span class="ph-hold">${esc(CONFIG.EMAIL)}</span>`}</p></div>
+    <div class="row"><a class="btn wa" href="${waChat}" target="_blank" rel="noopener noreferrer">${IC_WA}Chat on WhatsApp</a>
+    <a class="btn line" href="${CONFIG.INSTAGRAM_DM_URL}" target="_blank" rel="noopener noreferrer" aria-label="Message on Instagram (opens in a new tab)">${IC_IG}Message on Instagram</a>
+    </div>
+  </div></section>`;
+}
+
+function listing(key){
+  const [label,val]=FILTERS[key];
+  setTitle(label);
+  const items=PRODUCTS.filter(p=>!val||p.sleeve===val);
+  app.innerHTML=`<div class="page"><h1 style="font-size:clamp(28px,6vw,40px);margin-bottom:16px">${esc(label)}</h1>${chips(key)}
+  ${items.length?grid(items,4,2):`<div class="msg"><p>No ${esc(label.toLowerCase())} jerseys yet. Message us on Instagram to hear when they land.</p><a class="btn line" href="${CONFIG.INSTAGRAM_DM_URL}" target="_blank" rel="noopener noreferrer">${IC_IG}Message on Instagram</a></div>`}</div>`;
+}
+
+function product(id){
+  const p=byId(id);
+  if(!p){setTitle("Not found");app.innerHTML=`<div class="page empty"><h1>Jersey not found</h1><a class="btn" href="#collections">Shop all jerseys</a></div>`;return}
+  setTitle(p.name);
+  let size="",qty=1,cur=0;
+  const off=offPct(p);
+  const multi=p.photos.length>1;
+  app.innerHTML=`<div class="page"><nav class="crumb" aria-label="Breadcrumb"><a href="#home">Home</a> / <a href="#collections">Collections</a> / <span aria-current="page">${esc(p.name)}</span></nav>
+  <div class="pdp"><div>
+    <img class="gal-main" id="gm" src="${big(p.photos[0])}" width="900" height="1200" alt="${esc(p.alt)}" fetchpriority="high" decoding="async">
+    <div class="thumbs" id="th" ${multi?"":"hidden"}>${p.photos.map((n,i)=>`<button data-i="${i}" aria-label="Photo ${i+1} of ${p.photos.length}" aria-current="${i===0}"><img src="${small(n)}" width="72" height="96" alt="" loading="lazy"></button>`).join("")}</div>
+  </div><div>
+    <h1>${esc(p.name)}</h1>
+    <div class="price">${rs(p.price)} ${p.mrp>p.price?`<s><span class="sr">Original price </span>${rs(p.mrp)}</s>`:""}${off?`<span class="save">${off}% off</span>`:""}</div>
+    <p class="note">Shipping ${CONFIG.SHIPPING?rs(CONFIG.SHIPPING):"free"} across India. Dispatch within 2 days.</p>
+    ${p.soldOut?`<p class="note" style="margin-top:16px;font-weight:700">This jersey is sold out right now.</p><div class="actions"><button class="btn" disabled>Sold out</button><a class="btn wa" href="${waAsk(p)}" target="_blank" rel="noopener noreferrer">${IC_WA}Ask when it’s back</a></div>`:`
+    <div class="lbl"><span id="szl">Size</span><button type="button" class="linkbtn" data-sc>Size chart</button></div>
+    <div class="sizes" id="sz" role="group" aria-labelledby="szl">${p.sizes.map(s=>`<button type="button" aria-pressed="false" data-s="${s}">${s}</button>`).join("")}</div>
+    <p class="note" style="margin-top:8px">No size exchanges. Please check the <button type="button" class="linkbtn" data-sc>size chart</button> first.</p>
+    <div class="lbl"><span id="ql">Quantity</span></div>
+    <div class="qty" role="group" aria-labelledby="ql"><button type="button" id="qm" aria-label="Decrease quantity">−</button><span id="qv" aria-live="polite">1</span><button type="button" id="qp" aria-label="Increase quantity">+</button></div>
+    <div class="err" id="er" role="alert"></div>
+    <div class="actions"><button class="btn line" id="atc">Add to cart</button><button class="btn alt" id="buy">Buy now</button></div>`}
+    <div class="disc"><p class="dt">Return, refund &amp; exchange policy</p>
+      <p>No returns or exchanges for change of mind, personal preference or wrong size. Received a damaged, defective or incorrect item? WhatsApp us with your order ID and photos.</p>
+      <details><summary>Read the full policy</summary>${REFUND.map(([h,t],i)=>`<p><strong>${i+1}. ${h}</strong></p>${t}`).join("")}</details>
+      <div class="row"><a class="btn line sm" href="#refund">Full policy page</a><a class="btn wa sm" href="${WA_SUPPORT}" target="_blank" rel="noopener noreferrer">${IC_WA}Report a problem</a></div></div>
+    <p class="desc">${esc(p.desc)}</p>
+    <div class="spec">${p.specs.map(r=>`<div><span>${esc(r[0])}</span><span>${esc(r[1])}</span></div>`).join("")}</div>
+    <p class="note" style="margin-top:12px">Photos are for illustration. Colour and print may vary slightly.</p>
+  </div></div>
+  <div class="related"><h2>You may also like</h2>${grid(PRODUCTS.filter(x=>x.id!==p.id).slice(0,4))}</div></div>`;
+  $("#th").onclick=e=>{const b=e.target.closest("button");if(!b)return;cur=+b.dataset.i;$("#gm").src=big(p.photos[cur]);$$("#th button").forEach((c,i)=>c.setAttribute("aria-current",i===cur))};
+  if(!p.soldOut){
+  $("#sz").onclick=e=>{const b=e.target.closest("button");if(!b)return;size=b.dataset.s;$$("#sz button").forEach(c=>c.setAttribute("aria-pressed",c===b));$("#er").textContent=""};
+  $("#qm").onclick=()=>{if(qty>1)$("#qv").textContent=--qty};
+  $("#qp").onclick=()=>{if(qty<10)$("#qv").textContent=++qty};
+  const need=()=>{if(!size){$("#er").textContent="Please select a size first.";return false}return true};
+  $("#atc").onclick=()=>{if(!need())return;addToCart(p.id,size,qty);$("#atc").textContent="Added ✓";live(`${p.name}, size ${size}, added to cart`);setTimeout(()=>{const b=$("#atc");if(b)b.textContent="Add to cart"},1600)};
+  $("#buy").onclick=()=>{if(!need())return;addToCart(p.id,size,qty);location.hash="#checkout"};
+  }
+}
+
+function cart(){
+  setTitle("Your cart");
+  const c=loadCart();
+  if(!c.length){app.innerHTML=`<div class="page empty"><h1>Your cart is empty</h1><p>Pick a jersey and it will show up here.</p><br><a class="btn alt" href="#collections">Shop now</a></div>`;return}
+  const t=totals();
+  app.innerHTML=`<div class="page"><h1 style="font-size:clamp(28px,6vw,40px);margin-bottom:8px">Your cart</h1>
+  ${c.map((x,i)=>{const p=byId(x.id);return `<div class="cart-row"><a href="#product-${p.id}"><img src="${small(p.photos[0])}" width="72" height="96" alt="${esc(p.alt)}"></a>
+  <div><h2 style="font-size:15px;margin:0"><a href="#product-${p.id}">${esc(p.name)}</a></h2><p class="note">Size ${x.size} · ${rs(p.price)} each</p>
+  <div class="qty" role="group" aria-label="Quantity for ${esc(p.name)}, size ${x.size}"><button type="button" data-q="${i}" data-d="-1" aria-label="Decrease quantity">−</button><span>${x.qty}</span><button type="button" data-q="${i}" data-d="1" aria-label="Increase quantity">+</button></div>
+  <button type="button" class="rm" data-r="${i}" aria-label="Remove ${esc(p.name)}, size ${x.size}">Remove</button></div>
+  <strong>${rs(p.price*x.qty)}</strong></div>`}).join("")}
+  <div class="sum"><div><span>Subtotal</span><span>${rs(t.sub)}</span></div><div><span>Shipping</span><span>${t.ship?rs(t.ship):"Free"}</span></div><div class="tot"><span>Total</span><span>${rs(t.total)}</span></div>
+  <a class="btn alt" href="#checkout" style="margin-top:8px">Checkout</a></div></div>`;
+  app.onclick=e=>{
+    const r=e.target.closest("[data-r]"),q=e.target.closest("[data-q]");
+    if(!r&&!q)return;const c=loadCart();
+    if(r){c.splice(+r.dataset.r,1)}else{const it=c[+q.dataset.q];it.qty=Math.max(1,Math.min(10,it.qty+ +q.dataset.d))}
+    saveCart(c);cart();
+    const f=$(r?"main":`[data-q="${q.dataset.q}"][data-d="${q.dataset.d}"]`);if(f)f.focus({preventScroll:true});
+  };
+}
+
+function checkout(){
+  setTitle("Checkout");
+  const c=loadCart();
+  if(!c.length){location.hash="#cart";return}
+  const t=totals();
+  app.innerHTML=`<div class="page"><h1 style="font-size:clamp(28px,6vw,40px);margin-bottom:16px">Checkout</h1><div class="co"><div>
+  <form id="f" novalidate><h2 style="font-size:20px;margin:0">Delivery details</h2>
+  <label>Full name<input name="name" autocomplete="name" required></label>
+  <div class="two"><label>Phone (WhatsApp)<input name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" required></label><label>Email (optional)<input name="email" type="email" autocomplete="email"></label></div>
+  <label>Address<textarea name="addr" rows="3" autocomplete="street-address" required></textarea></label>
+  <div class="two"><label>City<input name="city" autocomplete="address-level2" required></label><label>State<input name="state" autocomplete="address-level1" value="Kerala" required></label></div>
+  <label style="max-width:220px">Pincode<input name="pin" inputmode="numeric" maxlength="6" autocomplete="postal-code" required></label>
+  <label class="check"><input type="checkbox" name="pol"><span>I have read the <a href="#refund" target="_blank" rel="noopener noreferrer" style="text-decoration:underline">Return, Refund &amp; Exchange Policy</a> (opens in a new tab)</span></label>
+  <div class="err" id="fe" role="alert"></div>
+  <button class="btn alt" type="submit">Continue to payment</button></form>
+  <div class="box hide" id="payb" style="margin-top:24px" tabindex="-1"></div></div>
+  <div class="box"><h2 style="font-size:20px;margin-bottom:10px">Order summary</h2>
+  ${c.map(x=>{const p=byId(x.id);return `<div style="display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:6px 0"><span>${esc(p.name)} · ${x.size} × ${x.qty}</span><span>${rs(p.price*x.qty)}</span></div>`}).join("")}
+  <div class="sum" style="margin-top:12px"><div><span>Subtotal</span><span>${rs(t.sub)}</span></div><div><span>Shipping</span><span>${t.ship?rs(t.ship):"Free"}</span></div><div class="tot"><span>Total</span><span>${rs(t.total)}</span></div></div></div></div></div>`;
+  const u0=getUser();if(u0){const E0=$("#f").elements;E0.name.value=u0.name;E0.phone.value=u0.phone}
+  $("#f").onsubmit=e=>{
+    e.preventDefault();
+    const E=e.target.elements,d={},keys=["name","phone","email","addr","city","state","pin"];
+    keys.forEach(k=>d[k]=E[k].value.trim());
+    const bad=[];
+    if(!d.name)bad.push("name");
+    if(!/^[6-9]\d{9}$/.test(d.phone))bad.push("phone");
+    if(d.email&&!/^\S+@\S+\.\S+$/.test(d.email))bad.push("email");
+    if(d.addr.length<10)bad.push("addr");
+    if(!d.city)bad.push("city");
+    if(!d.state)bad.push("state");
+    if(!/^\d{6}$/.test(d.pin))bad.push("pin");
+    keys.forEach(k=>{E[k].classList.toggle("bad",bad.includes(k));E[k].setAttribute("aria-invalid",bad.includes(k))});
+    if(!E.pol.checked)bad.push("pol");
+    if(bad.length){$("#fe").textContent=(bad.length===1&&bad[0]==="pol")?"Please tick the policy box to continue.":"Please check the highlighted fields. Phone needs 10 digits and pincode 6 digits, and tick the policy box.";E[bad[0]].focus();return}
+    $("#fe").textContent="";
+    payStep(d,t);
+  };
+}
+
+let qrP;
+function loadQR(){return qrP||(qrP=new Promise((res,rej)=>{if(window.QRCode)return res();const s=document.createElement("script");s.src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js";s.onload=res;s.onerror=()=>{qrP=null;rej()};document.head.appendChild(s)}))}
+function payStep(d,t){
+  const oid="GK"+Date.now().toString().slice(-7);
+  const upi=`upi://pay?pa=${encodeURIComponent(CONFIG.UPI_ID)}&pn=${encodeURIComponent(CONFIG.PAYEE_NAME)}&am=${t.total}&cu=INR&tn=${encodeURIComponent("Order "+oid)}`;
+  const box=$("#payb");box.classList.remove("hide");
+  box.innerHTML=`<div class="pay"><h2 style="font-size:20px">Pay ${rs(t.total)} with UPI</h2>
+  <a class="btn alt" id="upib" href="${upi}">Pay with GPay or any UPI app</a>
+  <p class="note">On a phone the button opens your UPI app with the amount filled in. On a computer, scan the QR.</p>
+  <div class="qr" id="qr"></div>
+  <p class="note">UPI ID: <strong>${esc(CONFIG.UPI_ID)}</strong> · Order ${oid}</p>
+  <button class="btn" id="paid">I’ve paid, send my order</button>
+  <p class="note">After paying, tap the button above. It opens WhatsApp with your order details. Send it with your payment screenshot so we can confirm.</p></div>`;
+  const staticQR=()=>{if(!CONFIG.QR_IMAGE)return;$("#qr").innerHTML=`<img src="${CONFIG.QR_IMAGE}" alt="Gully Kit UPI QR code. Type the amount yourself." width="220" height="220">`};
+  loadQR().then(()=>{$("#qr").innerHTML="";new QRCode($("#qr"),{text:upi,width:200,height:200});
+    if(CONFIG.QR_IMAGE)box.querySelector(".pay").insertAdjacentHTML("beforeend",`<details style="width:100%"><summary>QR not scanning? Use our GPay QR</summary><div class="qr" style="margin-top:12px"><img src="${CONFIG.QR_IMAGE}" alt="Gully Kit GPay QR code" width="220" height="220"></div><p class="note">Type the amount ${rs(t.total)} yourself and add ${oid} as the note.</p></details>`)}).catch(staticQR);
+  box.scrollIntoView({behavior:"smooth",block:"start"});box.focus({preventScroll:true});
+  $("#paid").onclick=()=>{
+    const lines=loadCart().map(x=>{const p=byId(x.id);return `• ${p.name} | Size ${x.size} | Qty ${x.qty} | ${rs(p.price*x.qty)}`});
+    const msg=`New order ${oid}\n\n${lines.join("\n")}\n\nTotal paid: ${rs(t.total)} (UPI)\n\nName: ${d.name}\nPhone: ${d.phone}${d.email?"\nEmail: "+d.email:""}\nAddress: ${d.addr}, ${d.city}, ${d.state} - ${d.pin}\n\nPayment screenshot attached.`;
+    const wa=`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`;
+    try{window.open(wa,"_blank","noopener")}catch(e){}
+    saveCart([]);
+    setTitle("Order placed");
+    app.innerHTML=`<div class="page empty"><h1>Order placed</h1><p>Order ${oid}. Send the WhatsApp message with your payment screenshot. We’ll confirm once the payment is verified.</p><br><a class="btn wa" target="_blank" rel="noopener noreferrer" href="${wa}">${IC_WA}Open WhatsApp to send order</a><p style="margin-top:18px">When your jersey arrives, we’d love to hear what you think.</p><button class="btn line" type="button" data-rv>Write a review</button> <a class="btn line" href="#home">Back to shop</a></div>`;
+    window.scrollTo({top:0,behavior:"instant"});
+  };
+}
+
+/* ---------- policy pages ---------- */
+const PH=s=>`<span class="ph-hold">${esc(s)}</span>`;
+const mail=validEmail?`<a href="mailto:${CONFIG.EMAIL}">${CONFIG.EMAIL}</a>`:PH(CONFIG.EMAIL);
+const WA_SUPPORT=`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi Gully Kit, I need help with my order. Order ID: ")}`;
+const REFUND=[
+ ["No Return Policy",`<p>We do not accept returns or exchanges for reasons such as change of mind, personal preference, or incorrect size selection by the customer.</p><p>Please check the product description, size chart and order details carefully before placing your order.</p>`],
+ ["Damaged or Defective Products",`<p>If you receive a damaged, defective, incorrect or significantly different product from what you ordered, please contact our customer support team through WhatsApp as soon as possible after delivery.</p><p>Our team will review your complaint and provide an appropriate resolution in accordance with applicable consumer protection laws.</p>`],
+ ["Unboxing Video",`<p>We strongly recommend recording a continuous unboxing video while opening your parcel.</p><p>The video should clearly show:</p><ul><li>The original sealed package.</li><li>The package opening process.</li><li>The product received.</li><li>Any visible damage or defects.</li></ul><p>This helps us verify and process complaints more efficiently. However, the absence of an unboxing video does not automatically exclude complaints or rights available under applicable law.</p>`],
+ ["Customer Support",`<p>For damaged, defective or incorrect product complaints, please contact us through our official WhatsApp support channel with your order ID, photographs and available supporting evidence.</p><p>GULLY KIT reserves the right to investigate each complaint and provide a legally appropriate resolution.</p>`]
+];
+const REFUND_PAGE=()=>[
+ ["",`<p>At GULLY KIT, every order is carefully checked and packed before dispatch.</p>`],
+ ...REFUND.map(([h,t],i)=>[`${i+1}. ${h}`,t]),
+ ["",`<p>Thank you for shopping with GULLY KIT.</p><p><strong>Play anywhere. Wear everywhere.</strong></p><p><a class="btn wa" href="${WA_SUPPORT}" target="_blank" rel="noopener noreferrer">${IC_WA}Contact support on WhatsApp</a></p>`]
+];
+const POLICIES={
+ terms:["Terms of Service",()=>[
+  ["About us",`<p>Gully Kit (“we”, “us”) sells jerseys online across India. This site is run by ${PH(CONFIG.LEGAL_NAME)}, ${PH(CONFIG.ADDRESS)}. By placing an order you agree to these terms.</p>`],
+  ["Products and prices",`<p>All prices are in Indian Rupees (₹) and include applicable taxes. Photos are for illustration, and colour or print may vary slightly. We may change prices or withdraw a product at any time. Orders already paid for are not affected.</p>`],
+  ["Orders and payment",`<p>You pay by UPI. An order is confirmed only after we verify your payment and message you on WhatsApp. If a product is out of stock after you pay, we will offer a replacement or a full refund.</p>`],
+  ["Dispatch and delivery",`<p>We dispatch within 2 days of payment confirmation. See the <a href="#shipping">Shipping Policy</a> for delivery times.</p>`],
+  ["Returns, refunds and exchanges",`<p>We do not accept returns or exchanges for change of mind, personal preference or wrong size. Damaged, defective or incorrect items are handled as set out in the <a href="#refund">Return, Refund &amp; Exchange Policy</a>.</p>`],
+  ["Your responsibilities",`<p>Give correct name, phone number and address. We are not responsible for delays or loss caused by wrong details. Do not misuse the site or place false orders.</p>`],
+  ["Intellectual property",`<p>The Gully Kit name, logo and site content belong to us. Do not copy them without written permission.</p>`],
+  ["Liability",`<p>To the extent allowed by law, our liability is limited to the price you paid for the product concerned.</p>`],
+  ["Governing law",`<p>These terms follow the laws of India. Disputes fall under the courts at ${CONFIG.JURISDICTION}.</p>`],
+  ["Contact and grievances",`<p>${PH(CONFIG.GRIEVANCE)}, Grievance Officer. Email ${mail} or WhatsApp +${CONFIG.WHATSAPP_NUMBER}. We reply ${esc(CONFIG.RESPONSE_TIME)}.</p>`]]],
+ privacy:["Privacy Policy",()=>[
+  ["What we collect",`<p>When you order we collect your name, phone number, delivery address and, if you give it, your email. We also see your UPI payment details in our own UPI app, such as the payer name and amount.</p>`],
+  ["How we use it",`<ul><li>To process, pack and deliver your order.</li><li>To message you about your order on WhatsApp.</li><li>To handle returns and complaints.</li></ul>`],
+  ["Community sign-up and reviews",`<p>If you join the community, the name and number you enter stay in your own browser until you message us on WhatsApp. If you send a review, we may show it with your first name only if you allow it.</p>`],
+  ["Who we share it with",`<p>We share your name, phone number and address with the courier company that delivers your order. We do not sell your data.</p>`],
+  ["Your cart on this site",`<p>Your cart is stored only in your own browser. We do not run advertising or tracking cookies on this site.</p>`],
+  ["How long we keep it",`<p>We keep order details for as long as needed for delivery, returns, accounting and legal needs, then delete them.</p>`],
+  ["Your rights",`<p>You can ask us to show, correct or delete your personal data, as the Digital Personal Data Protection Act, 2023 allows. Email ${mail} or WhatsApp us.</p>`],
+  ["Contact",`<p>${PH(CONFIG.LEGAL_NAME)}, ${PH(CONFIG.ADDRESS)}.</p>`]]],
+ refund:["Return, Refund & Exchange Policy",REFUND_PAGE],
+ shipping:["Shipping Policy",()=>[
+  ["Where we deliver",`<p>We deliver across India. We do not ship outside India.</p>`],
+  ["Dispatch",`<p>Orders are dispatched within <strong>2 days</strong> of payment confirmation.</p>`],
+  ["Delivery time",`<p>Delivery usually takes 4 to 7 days after dispatch, depending on your pincode. Remote areas can take longer.</p>`],
+  ["Shipping charges",`<p>${CONFIG.SHIPPING?`Shipping is ${rs(CONFIG.SHIPPING)} per order.`:"Shipping is free on all orders."}</p>`],
+  ["Tracking",`<p>We send your tracking details on WhatsApp once the order ships.</p>`],
+  ["Wrong address or missed delivery",`<p>Please give a full address with pincode and a phone number that is reachable. Re-delivery caused by wrong details may cost extra.</p>`],
+  ["Lost or damaged parcels",`<p>If your parcel is lost or arrives damaged, message us on WhatsApp as soon as possible after delivery with your order ID and photos. We will review it as per the <a href="#refund">Return, Refund &amp; Exchange Policy</a>.</p>`]]]
+};
+function policy(key){
+  const [title,body]=POLICIES[key];setTitle(title);
+  app.innerHTML=`<div class="page doc"><h1>${title}</h1><p class="note">Last updated 25 November 2026. <span class="ph-hold">[Have this checked by a lawyer before launch]</span></p>${body().map(([h,t])=>`${h?`<h2>${h}</h2>`:""}${t}`).join("")}<p><a class="btn line" href="#home">Back to shop</a></p></div>`;
+}
+
+/* ---------- community ---------- */
+const WELCOME=["👋 Welcome to GULLY KIT!","What’s up! 🔥 Thanks for joining the GULLY KIT community.","Discover your favourite football jerseys, vintage classics and streetwear essentials — all in one place.","⚽ Wear the game. Own the streets.","Need help with an order or have any questions? We’re just a WhatsApp message away!","GULLY KIT — Play anywhere. 🖤"];
+function getUser(){try{return JSON.parse(localStorage.getItem("gk_user")||"null")}catch(e){return null}}
+function setUser(u){try{u?localStorage.setItem("gk_user",JSON.stringify(u)):localStorage.removeItem("gk_user")}catch(e){}updNav()}
+function updNav(){const u=getUser();$("#joinlink").textContent=u?"Hi, "+u.name.split(" ")[0]:"Join"}
+function join(){
+  setTitle("Join the community");
+  const u=getUser();
+  if(u){joined(u);return}
+  app.innerHTML=`<div class="page doc"><h1>Join the Gully Kit community</h1><p class="note">Get new drops, offers and updates on WhatsApp. No password needed.</p>
+  <form id="jf" novalidate style="margin-top:16px">
+    <label>Your name<input name="name" autocomplete="name" required></label>
+    <label>WhatsApp number<input name="phone" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" required></label>
+    <label class="check"><input type="checkbox" name="ok"><span>I agree to get community updates from Gully Kit on WhatsApp. I can leave any time.</span></label>
+    <div class="err" id="je" role="alert"></div>
+    <button class="btn alt" type="submit">Join now</button></form></div>`;
+  $("#jf").onsubmit=e=>{
+    e.preventDefault();const E=e.target.elements,name=E.name.value.trim(),phone=E.phone.value.trim(),bad=[];
+    if(name.length<2)bad.push("name");if(!/^[6-9]\d{9}$/.test(phone))bad.push("phone");if(!E.ok.checked)bad.push("ok");
+    ["name","phone"].forEach(k=>{E[k].classList.toggle("bad",bad.includes(k));E[k].setAttribute("aria-invalid",bad.includes(k))});
+    if(bad.length){$("#je").textContent=bad.includes("ok")&&bad.length===1?"Please tick the box to join.":"Please enter your name, a 10-digit WhatsApp number, and tick the box.";E[bad[0]].focus();return}
+    const user={name,phone};setUser(user);joined(user);window.scrollTo({top:0,behavior:"instant"});$("#main").focus({preventScroll:true});
+  };
+}
+function joined(u){
+  setTitle("Welcome");
+  const first=esc(u.name.split(" ")[0]);
+  const msg=`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(`👋 Hi Gully Kit! I'm ${u.name} (${u.phone}). I just joined the community.`)}`;
+  app.innerHTML=`<div class="page doc"><h1>You’re in, ${first}!</h1>
+  <div class="welcome" role="region" aria-label="Welcome message">${WELCOME.map(l=>`<p>${l}</p>`).join("")}</div>
+  <div class="row"><a class="btn wa" href="${msg}" target="_blank" rel="noopener noreferrer">${IC_WA}Message us on WhatsApp</a><a class="btn line" href="${CONFIG.INSTAGRAM_DM_URL}" target="_blank" rel="noopener noreferrer">${IC_IG}Message us on Instagram</a></div>
+  <p class="note" style="margin-top:12px">Tap “Message us” so we have your number for updates. Your details stay in this browser until you do.</p>
+  <button type="button" class="linkbtn" id="so">Not you? Sign out</button></div>`;
+  $("#so").onclick=()=>{setUser(null);join()};
+}
+function openReview(){const u=getUser(),E=$("#rvf").elements;if(u&&!E.name.value)E.name.value=u.name;$("#rve").textContent="";$("#rv").showModal()}
+$("#rvf").addEventListener("submit",e=>{
+  e.preventDefault();const E=e.target.elements,name=E.name.value.trim(),text=E.text.value.trim();
+  if(name.length<2||text.length<10){$("#rve").textContent="Please add your name and a review of at least 10 characters.";(name.length<2?E.name:E.text).focus();return}
+  const msg=`⭐ New review for Gully Kit\n\nRating: ${E.rate.value}/5\nName: ${name}\n${E.oid.value.trim()?"Order: "+E.oid.value.trim()+"\n":""}\n"${text}"\n\nOK to show on the site: ${E.ok.checked?"Yes":"No"}`;
+  window.open(`https://wa.me/${CONFIG.WHATSAPP_NUMBER}?text=${encodeURIComponent(msg)}`,"_blank","noopener");
+  e.target.reset();$("#rv").close();live("Thanks! Your review is ready to send in WhatsApp.");
+});
+
+/* ---------- admin (private, loaded only on #manage) ---------- */
+function manage(){
+  setTitle("Admin");
+  if(!$('meta[name="robots"]')){const m=document.createElement("meta");m.name="robots";m.content="noindex";document.head.appendChild(m)}
+  const go=()=>window.GKAdmin.open({app,live:window.GK_DATA||{rev:0,settings:{},banners:{},products:[],reviews:[]}});
+  if(window.GKAdmin){go();return}
+  app.innerHTML=`<div class="page"><p class="note">Loading admin…</p></div>`;
+  const sc=document.createElement("script");sc.src="admin.js";sc.onload=go;sc.onerror=()=>{app.innerHTML=`<div class="page"><div class="msg"><p>Admin could not load. Make sure admin.js is in your site folder.</p></div></div>`};document.head.appendChild(sc);
+}
+function injectLD(){try{
+  const U=CONFIG.SITE_URL,g=[{"@type":"Organization","@id":U+"/#org","name":"Gully Kit","url":U+"/","email":CONFIG.EMAIL,"sameAs":[CONFIG.INSTAGRAM_URL],"slogan":"Play anywhere. Wear everywhere."},{"@type":"WebSite","url":U+"/","name":"Gully Kit"}];
+  PRODUCTS.forEach(p=>{const im=big(p.photos[0]);g.push({"@type":"Product","@id":`${U}/#product-${p.id}`,"name":p.name,"description":p.desc,"image":im.indexOf("img/")===0?[`${U}/${im}`]:undefined,"sku":`GK-${String(p.id).padStart(2,"0")}`,"brand":{"@type":"Brand","name":"Gully Kit"},"offers":{"@type":"Offer","url":`${U}/#product-${p.id}`,"priceCurrency":"INR","price":String(p.price),"availability":p.soldOut?"https://schema.org/OutOfStock":"https://schema.org/InStock","itemCondition":"https://schema.org/NewCondition"}})});
+  const sc=document.createElement("script");sc.type="application/ld+json";sc.textContent=JSON.stringify({"@context":"https://schema.org","@graph":g});document.head.appendChild(sc)}catch(e){}}
+function initChrome(){
+  $(".topbar").innerHTML=`${esc(BN.topbar)}<a href="#collections">${esc(BN.topbarCta)}</a>`;
+  if(isAdmin){const b=document.createElement("div");b.className="prev";b.setAttribute("role","region");b.setAttribute("aria-label","Admin preview");b.innerHTML=`Preview mode: you are seeing your unpublished changes. <a href="#manage">Open admin</a><button type="button" id="xprev">Exit preview</button>`;document.body.insertBefore(b,document.body.firstChild);$("#xprev").onclick=()=>{try{localStorage.removeItem("gk_admin")}catch(e){}location.hash="#home";location.reload()}}
+  injectLD();
+}
+
+/* ---------- router ---------- */
+let curKey="",firstRoute=true;
+function errorView(e){
+  console.error(e);setTitle("Something went wrong");
+  app.innerHTML=`<div class="page"><div class="msg"><h1 style="font-size:24px;color:var(--ink)">We couldn’t load the jerseys</h1><p>Something went wrong on our side. Please try again, or order on WhatsApp.</p><button class="btn" id="retry">Try again</button> <a class="btn wa" href="${waChat}" target="_blank" rel="noopener noreferrer">${IC_WA}Chat on WhatsApp</a></div></div>`;
+  $("#retry").onclick=route;
+}
+function setNav(k){$$("#nav a").forEach(a=>a.getAttribute("data-n")===k?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"))}
+function route(){
+  app.onclick=null;closeMenu();
+  if(!DATA_OK){errorView(new Error("site-data.js missing"));return}
+  const h=(location.hash||"#home").slice(1);
+  let key=h,nav="";
+  try{
+    if(["contact","new","trust","reviews"].includes(h)){
+      if(curKey!=="home"){home();curKey="home";fixImgs()}
+      setNav(h==="contact"?"contact":"home");
+      const el=document.getElementById(h);if(el){el.scrollIntoView();}
+      toggleFab(false);return;
+    }
+    if(h==="home"||h===""){home();nav="home"}
+    else if(FILTERS[h]){listing(h);nav="collections"}
+    else if(/^product-\d+$/.test(h)){product(+h.slice(8))}
+    else if(h==="cart"){cart()}
+    else if(h==="checkout"){checkout()}
+    else if(h==="join"){join();nav="join"}
+    else if(h==="manage"){manage()}
+    else if(POLICIES[h]){policy(h)}
+    else{home();key="home";nav="home"}
+    curKey=key==="home"||h===""?"home":key;
+    setNav(nav);toggleFab(h==="checkout"||h==="manage");fixImgs();
+    window.scrollTo({top:0,behavior:"instant"});
+    if(!firstRoute)$("#main").focus({preventScroll:true});
+    firstRoute=false;
+  }catch(e){errorView(e);firstRoute=false}
+}
+function toggleFab(hide){$("#fab").classList.toggle("hide",hide)}
+function closeMenu(){const hd=$("#top");hd.classList.remove("open");$("#mb").setAttribute("aria-expanded","false");$("#mb").setAttribute("aria-label","Open menu")}
+$("#mb").onclick=()=>{const hd=$("#top"),o=hd.classList.toggle("open");$("#mb").setAttribute("aria-expanded",o);$("#mb").setAttribute("aria-label",o?"Close menu":"Open menu")};
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&$("#top").classList.contains("open")){closeMenu();$("#mb").focus()}});
+
+/* delegated: quick add + size chart */
+document.addEventListener("click",e=>{
+  const a=e.target.closest("[data-add]");
+  if(a){const id=+a.dataset.add,sel=$("#qs-"+id);if(!sel.value){sel.focus();sel.setAttribute("aria-invalid","true");live("Please select a size first");sel.style.borderColor="var(--err)";return}
+    addToCart(id,sel.value,1);sel.style.borderColor="";sel.removeAttribute("aria-invalid");a.textContent="Added ✓";live(`${byId(id).name}, size ${sel.value}, added to cart`);setTimeout(()=>{a.textContent="Add to cart"},1600);return}
+  if(e.target.closest("[data-sc]")){$("#sc").showModal();return}
+  if(e.target.closest("[data-rv]")){openReview();return}
+  if(e.target.closest("[data-close]")){e.target.closest("dialog").close()}
+});
+$("#sct").innerHTML=SIZE_CHART.map(r=>`<tr><th scope="row">${r[0]}</th><td>${r[1]}</td><td>${r[2]}</td></tr>`).join("");
+$("#fab").href=waChat;
+$("#fgrp").innerHTML=`<a class="fl" href="${CONFIG.INSTAGRAM_DM_URL}" target="_blank" rel="noopener noreferrer">Message on Instagram</a>`
+if(validEmail){$("#femail").innerHTML=`<a class="fl" href="mailto:${CONFIG.EMAIL}">${CONFIG.EMAIL}</a>`}
+window.addEventListener("hashchange",route);
+initChrome();updCount();updNav();route();
+</script>
+</body>
+</html>
+<script async src="/.netlify/scripts/hud?variant=public" data-nf-variant="public" data-netlify-site-id="b8bf1f45-94b5-4f3c-8bee-4579d87aeab7" data-app-host="app.netlify.com" data-account-tier="free"></script>

@@ -27,7 +27,7 @@ window.GK_DATA={
    "id": 1,
    "name": "Royal Blue Colour-Block Jersey",
    "sleeve": "Half Sleeve",
-   "price": 399,
+   "price": 9,
    "mrp": 599,
    "tag": "New",
    "showDiscount": false,

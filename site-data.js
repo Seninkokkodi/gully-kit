@@ -1,5 +1,5 @@
 window.GK_DATA={
- "rev": 3,
+ "rev": 4,
  "settings": {
   "UPI_ID": "mohamedajmal6282-1@okhdfcbank",
   "PAYEE_NAME": "Gully Kit",
@@ -27,7 +27,7 @@ window.GK_DATA={
    "id": 1,
    "name": "Royal Blue Colour-Block Jersey",
    "sleeve": "Half Sleeve",
-   "price": 350,
+   "price": 389,
    "mrp": 599,
    "tag": "New",
    "showDiscount": true,
